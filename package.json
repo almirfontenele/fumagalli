@@ -1,0 +1,16 @@
+{
+  "name": "site-contabilidade-fumagalli",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional estático da Contabilidade Fumagalli.",
+  "scripts": {
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "contabilidade",
+    "institucional",
+    "fumagalli"
+  ]
+}
+
+

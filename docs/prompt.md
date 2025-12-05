@@ -1,0 +1,1 @@
+Voce é um desenvolvedor web especialista e baseado no arquivo C:\projetos\fumagali\site\docs\Apresentação Contabilidade Fumagalli.pdf crie um site institucional 
